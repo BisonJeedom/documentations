@@ -12,12 +12,18 @@ Voir le changelog de la version stable ici : [Changelog Stable](https://github.c
 
 # Version Bêta
 
+## 18/09/2026
+
+Nouveautés / Evolutions :
+
+- {Dépendance} Utilisation d'une classe intégrée au core pour générer le code 2FA. L'installation d'une dépendance n'est donc plus nécéssaire
+
 ## 10/09/2026
 
 Nouveautés / Evolutions :
 
 - {Dépendance} Installation d'une dépendance pour générer un code 2FA
-- {Moteur} Prise en charge du MFA dans le mode de conatournement de l'API
+- {Moteur} Prise en charge du MFA dans le mode de contournement de l'API
 - {Moteur} Ajout d'une commande "Erreur de récupération des données"
 - {Template} Affichage d'un icône indiquant une potentielle erreur de récupération des données en lien avec la commande "Erreur de récupération des données"
 - {Logs} Modification de quelques lignes de logs en mode debug
