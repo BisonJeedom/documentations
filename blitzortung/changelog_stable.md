@@ -6,6 +6,12 @@
 
 # Version Stable
 
+## 15/11/2026
+
+Corrections :
+
+- Fix de conditions pour vérifier que l'orage s'éloigne (merci @sagitaz)
+
 ## 29/08/2026
 
 Corrections :

@@ -12,6 +12,12 @@ Voir le changelog de la version stable ici : [Changelog Stable](https://github.c
 
 # Version Béta
 
+## 15/11/2026
+
+Corrections :
+
+- Fix de conditions pour vérifier que l'orage s'éloigne (merci @sagitaz)
+
 ## 28/08/2026
 
 Corrections :
