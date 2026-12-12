@@ -12,6 +12,12 @@ Voir le changelog de la version stable ici : [Changelog Stable](https://github.c
 
 # Version Béta
 
+## 12/12/2026
+
+Améliorations :
+
+- Ajout d'un template "Moderne (type carte)" suite à une idée de JeedomCommunity (merci @Twin)
+
 ## 15/11/2026
 
 Corrections :
