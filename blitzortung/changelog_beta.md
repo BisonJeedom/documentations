@@ -16,7 +16,7 @@ Voir le changelog de la version stable ici : [Changelog Stable](https://github.c
 
 Améliorations :
 
-- Ajout d'un template "Moderne (type carte)" suite à une idée de JeedomCommunity (merci @Twin)
+- Ajout d’un template « Moderne (type carte) » suite à une idée sur JeedomCommunity (merci @Twin)
 
 ## 15/11/2026
 
