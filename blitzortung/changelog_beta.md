@@ -12,6 +12,16 @@ Voir le changelog de la version stable ici : [Changelog Stable](https://github.c
 
 # Version Béta
 
+## 20/12/2026
+
+Améliorations :
+
+- Amélioration du template « Moderne (type carte) » : Réduction possible de la taille des caractères, redimensionnement horizontal et vertical, matérialisation de la meilleure heure pour démarrer un équipement, possibilité d'afficher ou non le nom de l'équipement
+
+Corrections :
+
+- Correction du template « Moderne (type carte) » pour le graphique année quand il n'y a pas 12 mois de données
+
 ## 12/12/2026
 
 Améliorations :
